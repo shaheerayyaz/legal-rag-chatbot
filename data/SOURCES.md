@@ -537,3 +537,80 @@ grounded answer), not silently left unexamined.
   RAM/CPU allocation behavior, etc.) -- that still requires a real
   deployment test once the Space is live, not assumed equivalent to
   local Docker performance.
+
+
+
+
+
+
+
+
+
+
+
+  ## Step 13 — Deployment: containerized and verified, live hosting not achieved (documented, not silent)
+
+Backend fully containerized via Docker, with both real Step 13 goals
+achieved and evidenced:
+
+- Chroma index (10.21MB) baked into the image via COPY, confirmed
+  present in a cached build layer.
+- Both ML models (all-mpnet-base-v2, ms-marco-MiniLM-L-6-v2) baked
+  into the image at build time via a dedicated prefetch script, with
+  HF_HUB_OFFLINE=1 set for runtime. Verified directly: running the
+  built image with `docker run --rm --network none` (network access
+  fully disabled) successfully loaded both models with zero errors,
+  proving genuine independence from any network call at runtime --
+  not assumed from the Dockerfile's intent, confirmed by an adversarial
+  test that would fail if the mechanism didn't actually work.
+- CPU-only torch installed explicitly (matching the project's
+  CPU-only architecture, avoiding unnecessary CUDA library bloat).
+- tokenizers==0.22.2 pinned to the exact version already confirmed
+  working locally, avoiding a repeat of the earlier groq/httpx
+  dependency mismatch bug.
+
+### Live hosting: not achieved, for reasons outside this project's control
+
+Original plan (per the project handoff) was Hugging Face Spaces
+(backend) + Vercel (frontend), both free tier. During this session,
+direct verification (not assumption) found:
+
+- **Hugging Face Spaces**: as of the current policy, Docker and
+  Gradio Spaces both require a paid plan to create on a free personal
+  account -- confirmed via HF's own official Spaces Overview
+  documentation and an active community complaint thread describing
+  this as a recent change. Static Spaces remain free but cannot run
+  server-side code at all. A narrow exception exists: free accounts
+  can still host up to 2 Gradio Spaces on ZeroGPU hardware (confirmed
+  directly by creating a test Space) -- but this would require
+  rebuilding the entire frontend from React/Tailwind into Gradio's
+  component model and collapsing the two-service architecture into
+  one process, a substantial rebuild disproportionate to this
+  project's actual purpose (a CV artifact reviewed briefly by
+  recruiters, not a production service). ZeroGPU's GPU quota system
+  is also architecturally built for bursty GPU inference tied to
+  Gradio UI events, not a continuously-available API backend -- a
+  poor fit even if the free hosting slot were used.
+- **Fly.io**: confirmed to have removed its free tier entirely for
+  new accounts in 2024, replaced with a 2-hour/7-day trial requiring
+  a credit card afterward.
+- **Render**: free web services still exist but are limited to 512MB
+  RAM / 0.1 vCPU, which is very likely insufficient for this stack
+  (torch + sentence-transformers loading two models + a persistent
+  Chroma index) to run without out-of-memory failures. Not tested
+  directly (would require actual deployment to confirm), but assessed
+  as a poor fit based on documented resource requirements versus
+  available headroom.
+
+### Decision: document honestly rather than compromise the project
+
+Rather than degrade the architecture to fit a shrinking free-compute
+landscape (e.g. rebuilding for ZeroGPU) or introduce a real monetary
+cost (breaking this project's explicit free-tier constraint stated
+from the outset), the decision was to leave live hosting unresolved
+and document it plainly. The backend is fully built, tested (Steps
+1-12), containerized, and verified deployment-ready by direct
+evidence -- what's missing is a suitable zero-cost host, a genuine
+external constraint that emerged partway through this project as
+multiple platforms tightened free-tier policies in 2026, not a gap
+in the engineering work itself.

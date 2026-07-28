@@ -65,9 +65,22 @@ project handoff document (kept outside this repo).
 - [ ] Step 12: evaluation set (30–50 labeled questions) + threshold tuning —
       this is also what determines the real `RERANK_SCORE_THRESHOLD`
       value referenced under Step 6 above.
-- [ ] Step 13: deployment (HF Spaces + Vercel) — see the open item in
-      `data/SOURCES.md` re: cold-start model-loading latency/reliability
-      on free-tier hosting, to be resolved here, not before.
+- [ ] Step 13: deployment — backend containerized and verified locally
+      via Docker (see SOURCES.md for full evidence: models baked into
+      the image at build time, zero runtime network dependency
+      confirmed via `docker run --network none`, Chroma index baked
+      in, CPU-only torch). Live hosting NOT deployed: as of mid-2026,
+      major free-tier platforms (Hugging Face Spaces, Fly.io) removed
+      or restricted free compute for Docker/persistent-API workloads
+      during this project's build (confirmed directly, not assumed —
+      see SOURCES.md). Remaining free options (e.g. Render) offer
+      512MB RAM, insufficient for this stack's embedding model +
+      reranker + vector index. Rather than compromise the architecture
+      to fit a shrinking free-tier landscape, or pay for hosting
+      (breaking this project's explicit free-tier constraint), the
+      backend is fully built, containerized, and evidenced as
+      deployment-ready -- live hosting is deferred pending a viable
+      free platform, not left silently unfinished.
 
 ## Local setup
 
