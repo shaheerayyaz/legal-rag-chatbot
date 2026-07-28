@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+*.egg-info/
+
+# Env secrets
+.env
+
+# Raw source PDFs (public domain but kept out of repo; see data/raw/README.md)
+data/raw/*.pdf
+
+# The built Chroma index IS committed intentionally (see SOURCES.md /
+# handoff doc — free-tier hosting wipes disk on restart, so the index
+# must ship in the repo). Do not gitignore data/index/.
+
+# Node / frontend
+frontend/node_modules/
+frontend/dist/
+
+# OS cruft
+.DS_Store

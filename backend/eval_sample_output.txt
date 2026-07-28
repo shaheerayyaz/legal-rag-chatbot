@@ -1,0 +1,1318 @@
+
+================================================================================
+rent_restriction_2001_chunks.jsonl
+================================================================================
+
+--- rent_restriction_2001_s1 | Islamabad Rent Restriction Ordinance, 2001 Section 1 ---
+Title: Short title, extent, application and commencement
+Text: Short title, extent, application and commencement.— (1) This Ordinance may be called
+the Islamabad Rent Restriction Ordinance, 2001.
+(2) It shall extend to *such urban area of Islamabad Capital Territory and apply to such
+buildings and rented lands as the Federal Government may, by notification in the official Gazette,
+specify.
+(3) It shall come into force at once.
+
+--- rent_restriction_2001_s2_a | Islamabad Rent Restriction Ordinance, 2001 Section 2 ---
+Title: Definitions
+Text: Definitions. In this Ordinance, unless there is anything repugnant in the subject or context,-
+(a) “Authority” means the Capital Development Authority established under the
+Capital Development Authority Ordinance, 1960(XXIII of 1960);
+(b) “building” means any building or part thereof, together with all fittings and
+fixtures therein, if any, and includes any vacant land, garden, ground, godown
+and out‑house attached or appurtenant thereto, but does not include any place
+of religious worship;
+(c) “commercial building” means a building constructed and used solely for the
+purpose of an office, business or trade;
+*For such areas Pl. see SRO 83(KE)/02, dated 19 07 02.
+
+--- rent_restriction_2001_s2_b | Islamabad Rent Restriction Ordinance, 2001 Section 2 ---
+Title: Definitions
+Text: (d) “Controller” means a Controller of Rents appointed by the Federal Government
+from amongst persons holding a judicial office and includes an Additional
+Controller of Rent under this Ordinance;
+(e) “fair rent” means the rent of any building determined by the Controller under
+this Ordinance.
+(f) “family” means spouse, dependent children and dependent parents;
+(g) “landlord” means the owner of the premises and includes any person for the
+time being authorized or entitled to receive rent in respect of any building or
+rented land, whether on his own account or on behalf, or for the benefit, of any
+other person, or as a trustee, guardian or receiver, and or a tenant who, being
+authorized under the terms of his lease so to do, sublets the building and every
+other person for the time being deriving title from the landlord;
+1[(ga) “Mediation Council” means Mediation Council constituted under section 16A.]
+(h) “rented land” means any land let separately for the purpose of being used
+principally for business or trade;
+(i) “residential building” means any building used for the purpose of residence, but
+does not include an office, a boarding house, hostel, or motel; and
+(j) “tenant” means any person who undertakes or is bound to pay rent as
+consideration for the possession or occupation of a building or rented land by
+him or by any other person on his behalf, and includes, —
+(i) any person who continues to be in possession or occupation after the
+termination of his tenancy; and
+(ii) in the event of the death of the tenant, the members of his family who
+continue to be in possession or occupation of the building or rented land;
+and
+(k) *“Urban area” means such area or areas of the Islamabad Capital Territory as
+the Federal Government may, by notification in the official Gazette, specify.
+
+--- rent_restriction_2001_s3 | Islamabad Rent Restriction Ordinance, 2001 Section 3 ---
+Title: Power to exempt
+Text: Power to exempt. The Federal Government may, by notification in the official Gazette,
+direct that all or any of the provisions of this Ordinance shall not apply to such building or buildings
+as are, or may be, used as Government offices:
+Provided that such exemption shall not extend beyond the period of five years from the date of
+completion of construction of such building as certified by the Authority.
+
+--- rent_restriction_2001_s4 | Islamabad Rent Restriction Ordinance, 2001 Section 4 ---
+Title: Ordinance to override other Laws
+Text: Ordinance to override other Laws. The provisions of this Ordinance shall have effect
+notwithstanding anything contained in any other law for the time being in force, or in any instrument
+or document.
+
+--- rent_restriction_2001_s5 | Islamabad Rent Restriction Ordinance, 2001 Section 5 ---
+Title: Agreement between landlord and tenant
+Text: Agreement between landlord and tenant.⸺(1) A landlord shall not let out a premises to
+a tenant except by a tenancy agreement in writing.
+*For declatation of Urban Areas please see S.R.O 83/(KE)/02, date 19 07 2002.
+
+
+(2) A landlord shall present the tenancy agreement before the Controller within thirty days of
+signing the agreement.
+(3) The Controller shall enter the particulars of the tenancy in a register, affix his official seal
+on the tenancy agreement, retain a copy thereof and return the original tenancy agreement to the
+landlord.
+(4) The entry particulars of the tenancy shall not absolve the landlord or the tenant of their
+liability to register the tenancy agreement under the law relating to registration of documents.
+(5) A tenancy agreement entered in the office of a Controller or a certified copy thereof shall
+be a proof of the relationship of landlord and tenant.
+(6) Any other agreement which may be executed between the landlord and the tenant in respect
+of the premises shall be presented before the Controller in the same manner as provided in sub-section
+(2).]
+
+--- rent_restriction_2001_s6 | Islamabad Rent Restriction Ordinance, 2001 Section 6 ---
+Title: Tenure of tenancy
+Text: Tenure of tenancy. Subject to the provisions of section 17, no tenancy shall be valid beyond
+such period as the landlord and tenant may, by mutual agreement, fix before or after the
+commencement of the tenancy:
+Provided that a tenancy in force before the commencement of this Ordinance for which no
+period is fixed shall cease to be valid on the expiration of a period of two years from such
+commencement:
+Provided further that a tenancy which comes into force after the commencement of this
+Ordinance and for which no period is fixed shall not be valid after expiration of period of six months
+from the date of the receipt by the tenant of a notice in writing given by the landlord terminating the
+tenancy.
+
+--- rent_restriction_2001_s7 | Islamabad Rent Restriction Ordinance, 2001 Section 7 ---
+Title: Appointment of Rent Controller
+Text: Appointment of Rent Controller.—(1) The Federal Government shall appoint one or more
+Rent Controllers for an urban area of the Islamabad Capital Territory.
+(2) Where more than one Controller is appointed for urban area the Federal Government shall
+declare one of them to be the Senior Rent Controller.
+(3) An application under this Ordinance shall be filed before the Controller having jurisdiction
+over the area where the building or rented land, in respect of which the application is made, is situated:
+Provided that where there are more than one Controllers for an area, the application shall be
+made before the Senior Rent Controller who may either deal with it himself or make it over for disposal
+to other Controller.
+
+--- rent_restriction_2001_s8 | Islamabad Rent Restriction Ordinance, 2001 Section 8 ---
+Title: Landlord and Tenant to Fix Initial Rent
+Text: Landlord and Tenant to Fix Initial Rent.⸺(1) The landlord and Tenant shall through
+mutual agreement, fix initial rent of building, residential or non-residential rented land.
+(2) All payments in connection with tenancy between landlord and tenant shall be made
+through crossed cheques or with proper receipt or acknowledgment.]
+
+--- rent_restriction_2001_s9 | Islamabad Rent Restriction Ordinance, 2001 Section 9 ---
+Title: Increase of rent in certain cases.(1) Where the rent of any building other than non‑residential building or rented land has been determined by an agreement between the landlord and the tenant, no further increase in such rent shall, during the continuance of tenancy if it is less than three years, be permissible during the subsistence of the agreement except in cases where some addition, alteration or improvement has been carried out at the landlord's expense and on the request of the tenant in accordance with the by‑laws of the Authority
+Text: Increase of rent in certain cases.(1) Where the rent of any building other than
+non‑residential building or rented land has been determined by an agreement between the landlord and
+the tenant, no further increase in such rent shall, during the continuance of tenancy if it is less than
+three years, be permissible during the subsistence of the agreement except in cases where some
+addition, alteration or improvement has been carried out at the landlord's expense and on the request
+of the tenant in accordance with the by‑laws of the Authority.
+(2) The fair rent, as increased on the ground of some addition alteration or improvement under
+sub-section (1) shall not exceed the fair rent payable under this Ordinance for a similar building or
+rented land in the same locality with such addition, alteration or improvement and it shall not be
+chargeable until such addition, alteration or improvement has been completed.
+(3) Any dispute between the landlord and tenant in regard to any increase claimed on ground
+of some addition, alteration or improvement shall be decided by the Controller.
+
+--- rent_restriction_2001_s10 | Islamabad Rent Restriction Ordinance, 2001 Section 10 ---
+Title: Increase of rent of residential and non-residential buildings
+Text: Increase of rent of residential and non-residential buildings. ⸺The rent of residential
+as well as non-residential building shall stand automatically increased at the end of every one year of
+its tenancy by ten percent of the rent already being paid by the tenant.
+(2) Nothing in sub-section (1) shall apply if a landlord and a tenant agree to increase or not to
+increase rent by agreement in writing.]
+
+--- rent_restriction_2001_s11 | Islamabad Rent Restriction Ordinance, 2001 Section 11 ---
+Title: Landlord not to claim in excess of fair rent
+Text: Landlord not to claim in excess of fair rent. The landlord shall not claim or receive any
+premium or other like sum in addition to fair rent or any rent in excess of such fair rent and any
+agreement for payment of any sum in addition to rent in excess of such fair rent shall be void.
+
+--- rent_restriction_2001_s12 | Islamabad Rent Restriction Ordinance, 2001 Section 12 ---
+Title: Fine or premium not to be charged for grant, renewal or continuance of tenancy
+Text: Fine or premium not to be charged for grant, renewal or continuance of tenancy. No
+landlord shall, in consideration of the grant, renewal or continuance of a tenancy of any building or
+rented land require the payment of any fine, premium or any other like sum in addition to the rent.
+
+--- rent_restriction_2001_s13 | Islamabad Rent Restriction Ordinance, 2001 Section 13 ---
+Title: Money which should not have been paid may be recovered.(1) Where after the commencement of this Ordinance any sum not payable by a tenant under this Ordinance has been paid by him, such sum may, without prejudice to any other mode of recovery, be deducted by the tenant from the rent payable by him to the landlord: Provided that no such deduction shall be made by the tenant unless it has been allowed by the Controller on an application made by the tenant within six months of the payment of such sum
+Text: Money which should not have been paid may be recovered.(1) Where after the
+commencement of this Ordinance any sum not payable by a tenant under this Ordinance has been paid
+by him, such sum may, without prejudice to any other mode of recovery, be deducted by the tenant
+from the rent payable by him to the landlord:
+Provided that no such deduction shall be made by the tenant unless it has been allowed by the
+Controller on an application made by the tenant within six months of the payment of such sum.
+(2) The Controller may, on an application made by the tenant within six months of his having
+made payment of any such sum as is referred to in sub section (1), by order, direct the landlord to
+deposit the said sum within thirty days of the order for payment to the tenant.
+
+--- rent_restriction_2001_s14 | Islamabad Rent Restriction Ordinance, 2001 Section 14 ---
+Title: Landlord not to interfere with amenities enjoyed by the tenant
+Text: Landlord not to interfere with amenities enjoyed by the tenant. (1) No landlord shall,
+without just or sufficient cause, cut off or withhold any of the amenities such as electricity, gas or
+water enjoyed by the tenant.
+(2) A tenant in occupation of a building or rented land may, if the landlord has cut off or
+withheld any of amenities in contravention of the provisions of sub section (1), make a complaint to
+the Controller for restoration thereof.
+
+
+(3) If the Controller on enquiry finds that the tenant has been in enjoyment of the amenities
+and that they were cut off or withheld by the landlord without just or sufficient cause, he shall make
+an order directing the landlord to restore such amenities, or authorise the tenant to secure the same for
+himself and to incur such expenses thereon as the Controller may specify and any expenditure so
+incurred by the tenant shall be adjustable against the rent payable by the tenant in respect of that
+building or rented land as the case may be.
+
+--- rent_restriction_2001_s15_a | Islamabad Rent Restriction Ordinance, 2001 Section 15 ---
+Title: Failure by land-lord to make necessary repairs.(1) If a landlord fails to keep a building in a state of reasonable repair, or to make such repairs thereto, not being structural alteration as may, from time to time, be necessary, it shall be competent for the Controller to direct, on application by the tenant, and after such inquiry as the Controller may think necessary that such repairs may be made by the tenant and the cost thereof may be deducted from the rent payable by him: Provided that nothing in this section shall enable the tenant to spend on repairs any amount in a year exceeding the rent of the building for two months unless the Controller, after making necessary inquiry, is satisfied that such repairs are essential to render the building fit for occupation: Provided further that where, under the terms of the agreement of tenancy, a tenant is authorised to make repairs at the expense of the landlord, no application under this section shall be necessary: Provided also that the amount to be deducted from the rent payable on account of repairs in a year shall not exceed the amount of two month’s rent
+Text: Failure by land-lord to make necessary repairs.(1) If a landlord fails to keep a building
+in a state of reasonable repair, or to make such repairs thereto, not being structural alteration as may,
+from time to time, be necessary, it shall be competent for the Controller to direct, on application by
+the tenant, and after such inquiry as the Controller may think necessary that such repairs may be made
+by the tenant and the cost thereof may be deducted from the rent payable by him:
+Provided that nothing in this section shall enable the tenant to spend on repairs any amount in
+a year exceeding the rent of the building for two months unless the Controller, after making necessary
+inquiry, is satisfied that such repairs are essential to render the building fit for occupation:
+Provided further that where, under the terms of the agreement of tenancy, a tenant is authorised
+to make repairs at the expense of the landlord, no application under this section shall be necessary:
+Provided also that the amount to be deducted from the rent payable on account of repairs in a
+year shall not exceed the amount of two month’s rent.
+Explanation. — For the purpose of this section, a building shall be deemed to be in a state of
+reasonable repair when—
+(i) all floors, walls, pillars, arches and roofs are sound and watertight;
+(ii) all doors and windows are intact, properly painted or oiled and provided with
+proper hooks or bolts or other necessary fastenings;
+(iii) all rooms, out‑houses and appurtenant buildings are properly colour‑washed or
+white‑washed; and
+(iv) all electric, water, gas and sanitary fittings, if any are properly maintained and
+are safe, sound and without leakage.
+
+--- rent_restriction_2001_s16 | Islamabad Rent Restriction Ordinance, 2001 Section 16 ---
+Title: Reimbursement of expenses incurred on repairs under order of authority.(1) Where the Authority, in the exercise of its powers, under any law for the time being in force, directs a landlord to make certain specified repairs to his building not exceeding the rent of the building for two months and the landlord fails to comply with the direction, the tenant may, on the direction of the Authority, make such repairs
+Text: Reimbursement of expenses incurred on repairs under order of authority.(1) Where
+the Authority, in the exercise of its powers, under any law for the time being in force, directs a landlord
+to make certain specified repairs to his building not exceeding the rent of the building for two months
+and the landlord fails to comply with the direction, the tenant may, on the direction of the Authority,
+make such repairs.
+(2) Where a tenant makes any repairs in pursuance of a direction referred to in sub section (1),
+he shall, within three months of the completion of repair, submit to the Authority an account of the
+costs incurred by him on such repairs and the Authority shall, after due verification, certify such costs
+whereupon the tenant shall be entitled to deduct the amount of the certified costs from the rent payable
+by him.
+
+--- rent_restriction_2001_s16A_a | Islamabad Rent Restriction Ordinance, 2001 Section 16A ---
+Title: Mediation Council
+Text: Mediation Council.⸺(l) There shall be a Mediation Council consisting of⸺
+(a) President, Islamabad Chamber of Commerce or any other office holder of
+Islamabad Chamber of Commerce nominated by him ……… Convener
+(b) a representative of the tenant. ……… Member
+(c) a representative of the landlord. ……… Member
+(2) Every dispute between landlord and tenant under this act including dispute relating to
+goodwill shall be referred to Mediation Council.
+(3) On the first date of hearing after service of summons on the respondent, the Controller shall
+refer the matter to the Convener for mediation and direct the parties to appear before the Convener
+within seven days.
+(4) On receipt of a reference from the Controller for mediation and on appearance of the parties,
+the Controller shall require both the landlord as well as the tenant to nominate a representative within
+three days who shall be duly authorized by him in writing and attested by Oath Commissioner to make
+statement about the dispute and settlement of dispute on his behalf.
+(5) On receipt of nomination of representatives by the landlord and the tenant, the Convener
+shall convene the meeting of the Mediation Council not later than seven days and thereafter continue
+its proceedings on day to day basis and complete the same within thirty days.
+(6) In case settlement is not arrived at or any of the parties withdraws from the mediation
+proceedings, the Convener shall intimate the Controller in writing who shall proceed with case.
+(7) If a settlement is arrived at with the consent of representatives of tenant and landlord, the
+Convener shall make a settlement deed authenticated by him under his signatures and stamp of the
+ICC, providing all necessary details and also signed by the members of the Mediation Council and
+provide a copy of the settlement deed to each member without any cost.
+(8) The Convener shall file the settlement deed before the Controller within seven days who
+shall pass an order in terms of settlement deed arrived at by the parties and such order shall be final.]
+
+--- rent_restriction_2001_s17_a | Islamabad Rent Restriction Ordinance, 2001 Section 17 ---
+Title: Eviction of tenant
+Text: Eviction of tenant. (1) A tenant in possession of a building or rented land shall not be
+evicted therefrom except in accordance with provisions of this section.
+(2) A landlord who seeks to evict his tenant shall apply to the Controller for a direction in that
+behalf. If the Controller, after giving the tenant a reasonable opportunity of showing cause against the
+application, is satisfied that—
+(i) the tenant has not paid or tendered rent due by him in respect of the building or
+rented land, within fifteen days after the expiry of the time fixed in the
+agreement of tenancy with his landlord, or in the absence of any such agreement
+within sixty days from the period for which the rent is payable; or
+(ii) the tenant has without the written consent of the landlord—
+
+--- rent_restriction_2001_s17_b | Islamabad Rent Restriction Ordinance, 2001 Section 17 ---
+Title: Eviction of tenant
+Text: (a) transferred his right under the lease or sublet the entire building or rented
+land or any portion thereof; or
+(b) used the building or rented land for purpose other than that for which it
+was leased or has infringed any conditions on which the building or
+rented land is held;
+(iii) the tenant has committed such acts as are likely to impair materially the value
+or utility of the building or rented land; or
+(iv) the tenant has indulged in activities as are causing nuisance to the neighbours;
+or
+(v) the building or rented land is reasonably and in good faith required by the
+landlord for the reconstruction or erection of a building or the landlord has
+obtained the necessary sanction for the said reconstruction or erection from the
+Authority:
+Provided that the Controller may give the tenant a reasonable time for putting the landlord in
+possession of the building or rented land and may extend such time so as not to exceed three months
+in the aggregate.
+Explanation. —For the purpose of clause,—
+(i) the rent remitted by money order or tendered to the landlord in such manner as
+may be agreed upon by the landlord and the tenant or deposited in the office of
+the Controller shall be deemed to have been duly tendered; and
+(ii) where water charges, gas charges or electricity charges are payable by the tenant
+to the landlord such charges shall be deemed to be rent.
+(3) If, the Controller is not satisfied as provided in sub section (2), he shall make an order
+rejecting the application.
+(4) A landlord may apply to the Controller for an order directing the tenant to put the landlord
+in possession, —
+(a) in the case of residential building, if he requires it in good faith for his own
+occupation or of any member of his family and he or any member of his family,
+as the case may be, is not occupying any other residential building suitable for
+his needs at the time in the urban area:
+Provided that he or the said member of his family has not vacated such
+building in the Islamabad Capital Territory without sufficient cause after the
+commencement of this Ordinance; and
+(b) in the case of a commercial building or rented land, if he requires it in good faith
+for his own use or for the use of any member of his family:
+
+--- rent_restriction_2001_s17_c | Islamabad Rent Restriction Ordinance, 2001 Section 17 ---
+Title: Eviction of tenant
+Text: Provided that where the tenancy is for a specified period agreed upon
+between the landlord and the tenant, the landlord shall not be entitled to apply
+under this sub section before the expiry of such period:
+Provided further that where the landlord has obtained possession of a
+residential or commercial building or rented land under clause (a) or clause (b),
+he shall not be entitled to apply again under the said clauses for the possession
+of any other building or rented land unless the building or rented land of which
+he had previously taken possession has become unsuitable for his needs.
+(5) The Controller shall, if he is satisfied that the claim of the landlord under sub section (4) is
+bona fide, make an order directing the tenant to put the landlord in possession of the building or rented
+land on such date as may be specified by the Controller and, if the Controller is not satisfied, he shall
+make an order rejecting the application:
+Provided that the Controller may give the tenant a reasonable time for putting the landlord in
+possession of the building and may extend such time so as not to exceed three months in the aggregate.
+(6) Where the landlord who has obtained possession of a building in pursuance of an order
+made under sub section (5) does not himself, or where possession of the building or rented land has
+been obtained for any member of his family such member does not, occupy the building or rented land
+within one month of the date of obtaining its possession, or having obtained possession relets it within
+six months of the said date to any person other than the tenant, the tenant may apply to the Controller
+for an order directing that the possession of such building be restored to him and the Controller may
+make an order accordingly.
+(7) Where a landlord has obtained possession of a building in pursuance of an order under
+clause (v) of sub section (2) and does not have the building demolished within four months of the date
+of taking its possession, or does not reconstruct or erect the new building in accordance with
+Authority's regulations, unless he satisfies the Controller that he was prevented from having the
+building demolished or from reconstructing or erecting the building within the said period by reasons
+beyond his control, be punished with imprisonment for a term which may extend to six months, or
+with fine, or with both.
+(8) In proceedings under this section on the first date of hearing, or as soon thereafter as may
+be but before the issues are framed, the Controller shall direct the tenant to deposit in his office before
+a specified date all the rent due from him and also to deposit regularly till the final decision of the case
+before the fifteenth day of each month, the monthly rent which subsequently becomes due, and if there
+be any dispute as to the amount of rent due, the Controller shall determine such amount approximately.
+(9) If the tenant fail to deposit the amount of rent before the specified date or, as the case may
+be, before the fifteenth day of the month, his application if he is an applicant shall be dismissed or his
+defence, if he is a respondent, shall be struck off, and the landlord shall be put in possession of the
+building without any further proceedings.
+
+--- rent_restriction_2001_s18_a | Islamabad Rent Restriction Ordinance, 2001 Section 18 ---
+Title: Eviction of tenants where the landlord is a salaried employee, widow or minor Orphan
+Text: Eviction of tenants where the landlord is a salaried employee, widow or minor
+Orphan.—(1) Notwithstanding anything contained in this Ordinance or any other law for the time
+being in force,—
+(a) in a case where the landlord has died; or
+
+--- rent_restriction_2001_s18_b | Islamabad Rent Restriction Ordinance, 2001 Section 18 ---
+Title: Eviction of tenants where the landlord is a salaried employee, widow or minor Orphan
+Text: (b) in a case where the landlord is a salaried employee and has retired or is due to
+retire or has proceeded or is due to proceed on leave preparatory to retirement
+within a period of six months.
+a notice in writing may be given by such landlord or the widow or, minor child of the deceased
+landlord, as the case may be, to the tenant of a residential building informing him that he or she needs,
+the building for personal use and requiring him to deliver vacant possession of the building within a
+period of two months from the date of receipt of the notice:
+Provided that no application under this section shall be maintainable if it is made after one year
+from the date of the death of the landlord or, in the case of the retirement of a salaried person, before
+one year from or after one year of the date of his retirement:
+Provided further that in case where the landlord has died or salaried person has retired before
+the commencement of this Ordinance an application may be made within a period of one year from
+the date of such commencement.
+Explanation.— In computing the period of one year from the date of the death of the landlord,
+or from the date of retirement of a salaried person, the period of notice mentioned in sub section (1)
+shall be excluded.
+(2) The right to seek ejectment under sub section (1) shall also be available to a landlord of a
+residential building who is the wife, husband or a minor child of a salaried employee referred to in
+sub section (1).
+(3) In the case of landlord referred to in sub section (1), or sub section (2), who happens to be
+a landlord of more than one residential building whether or not in the same locality, action as provided
+for in this section shall be competent in respect of one of such residential building only.
+(4) A landlord referred to in clause (b) of sub section (1), or in sub section (2), who is in
+occupation of a residential building owned by him shall not be entitled to seek ejectment of a tenant
+from a residential building situated in the locality in which the building in occupation of the landlord
+is situated unless he offers the building in his occupation in exchange of the building in possession of
+the tenant on terms and conditions and on payment of such rent as may be determined by the
+Controller:
+Provided that the benefit of exchange shall not be available to the tenant who refuses to accept
+the offer or the terms and conditions and the rate for rent agreed by the landlord and tenant:
+Provided further that the tenancy in respect of the building given in exchange shall not extend
+beyond the period of tenancy fixed for the original building.
+(5) A tenant who, on receipt of the notice referred to in sub section (1), fails to deliver vacant
+possession of the building to the landlord, widow or minor orphan of the deceased landlord or to widow
+or minor child of the deceased landlord within the time allowed in the notice shall be liable to be
+ejected summarily by the Controller on an application being made to him in this behalf.
+(6) On an application being made to him under sub section (5), the Controller shall issue a
+notice to the tenant and, on being satisfied with the bona fides of the request of the landlord or the
+widow or minor orphan of a deceased landlord, as the case may be, order the summary ejectment of
+the tenant.
+
+--- rent_restriction_2001_s18_c | Islamabad Rent Restriction Ordinance, 2001 Section 18 ---
+Title: Eviction of tenants where the landlord is a salaried employee, widow or minor Orphan
+Text: (7) A landlord or a widow or orphan of a deceased landlord referred to in sub section (1) or
+sub section (2), who, within one year of his having obtained possession of a building as provided for
+in sub section (6), relets the building to any person other than the previous tenant shall be punishable
+with fine which may extend to five thousand rupees:
+Provided that if the amount of the annual rent for which the building is so relet exceeds five
+thousand rupees the amount of fine shall be equal to the amount of annual rent.
+(8) The notice referred to in sub section (1) or sub section (2) may, in the case of landlord who
+is a minor, be given by the guardian of such minor.
+
+--- rent_restriction_2001_s19 | Islamabad Rent Restriction Ordinance, 2001 Section 19 ---
+Title: Tenant to be informed in case of transfer of ownership
+Text: Tenant to be informed in case of transfer of ownership. Where the ownership of a
+building or rented land in the possession of a tenant has been transferred by way of sale, gift,
+inheritance or in any other mode or manner whatsoever, the new owner shall send an intimation of
+such transfer in writing by registered post to the tenant of such building or rented land and the tenant
+shall not be deemed to have defaulted in the payment of rent for the purposes of clause (i) of
+sub section (2) of section 17 if the rent due is paid within thirty days from the date when the intimation
+should, in the normal course, have reached the tenant.
+
+--- rent_restriction_2001_s20 | Islamabad Rent Restriction Ordinance, 2001 Section 20 ---
+Title: Decisions which have become final not to be reopened
+Text: Decisions which have become final not to be reopened. The Controller shall summarily
+reject any application under sub section (2) or sub sections (4) of sections 17 which raises substantially
+the same issue as has been finally decided in any former proceedings under this Ordinance unless new
+grounds or circumstances have arisen after the final decision in such proceedings.
+
+--- rent_restriction_2001_s21_a | Islamabad Rent Restriction Ordinance, 2001 Section 21 ---
+Title: Appeal
+Text: Appeal.— (1) Any party aggrieved by a final order of the Controller made under this
+Ordinance may, within thirty days of the date of such order, prefer an appeal to the District Judge.
+1[(2) An appeal may lie from an interlocutory order passed by the Controller.]
+(3) On such appeal being preferred, the District Judge may hear it himself or refer it for disposal
+to an Additional District Judge.
+(4) The District Judge may, suo motu or on an application of any party to proceedings, for
+reasons to be recorded in writing, recall an appeal made over by him to an Additional District Judge
+and either hear it himself or refer it for disposal to another Additional District Judge.
+(5) The appellate authority may, pending final disposal of appeal, suspend the operation of the
+order appealed against.
+(6) The appellate authority admitting an appeal for hearing shall have the same powers to direct
+tenant to deposit the rent as are vested in the Controller under this Ordinance and, if the tenant makes
+default in compliance with such an order, then if he is the appellant, his appeal shall be dismissed
+summarily and if the respondent, his defence shall be struck off.
+(7) The appellate authority shall after perusing the record of the case and giving the parties an
+opportunity of being heard and, if necessary, after making such further inquiry, as it thinks fit, either
+personally or through the Controller, make an appropriate order which shall be final.
+(8) The order of the Controller, subject to the result of appeal, shall be final.
+
+--- rent_restriction_2001_s22 | Islamabad Rent Restriction Ordinance, 2001 Section 22 ---
+Title: Transfer of case
+Text: Transfer of case. On the application of any of the parties and after notice to the parties and
+after hearing such of them as desire to be heard, or of its own motion, without such notice—
+(a) the District Judge may at any stage withdraw any application pending with a
+Controller subordinate to him and transfer the same for disposal to any other
+Controller subordinate to him and competent to try or dispose of the same; and
+(b) the High Court may at any stage withdraw any appeal pending with any District
+Judge and transfer the same for disposal to any other District Judge subordinate
+to it and competent to try or dispose of the same.
+
+--- rent_restriction_2001_s23 | Islamabad Rent Restriction Ordinance, 2001 Section 23 ---
+Title: Execution of orders
+Text: Execution of orders. Every order made under section 14 1[, 16A], section 17, section 18
+and every order passed in appeal under section 21, shall be executed by the Controller as if it were a
+decree of a Civil Court. The provisions of Order XXI of the First Schedule to the Code of Civil
+Procedure, 1908(Act V of 1908) shall, so far as may be, apply to the execution of orders made under
+this Ordinance.
+
+--- rent_restriction_2001_s24 | Islamabad Rent Restriction Ordinance, 2001 Section 24 ---
+Title: Procedure and power of Controller
+Text: Procedure and power of Controller.— (1) Unless otherwise provided in this Ordinance,
+no order under sections 9, 14, 15, 17 or 18 shall be made by the Controller except after holding an
+inquiry and affording to the parties an opportunity of being heard.
+(2) For the purposes of holding an inquiry of execution of orders under this Ordinance, the
+Controller shall have the same powers as are vested in a Court under the Code of Civil Procedure,
+1908 (Act V of 1908), when trying a suit or executing a decree in respect of the following matter,
+namely:—
+(a) summoning and enforcing the attendance of any person and examining him on
+oath;
+(b) compelling the discovery and production of any document and other material
+evidence; and
+(c) issuing a commission for the examination of witness.
+
+--- rent_restriction_2001_s25 | Islamabad Rent Restriction Ordinance, 2001 Section 25 ---
+Title: Service of summons and production of witnesses
+Text: Service of summons and production of witnesses.—(1) Service of summons once
+effected on a party shall be sufficient for the purposes of the entire proceedings before the Controller.
+(2) The production of witnesses shall be the responsibility of the parties and the Controller
+shall not summon a witness unless he is satisfied that the witness is a servant of the Federal
+Government, a Provincial Government, local authority or a corporate body and that he has to produce
+official record of such Government, local authority or corporate body as the same may be.
+(3) Except for sufficient reasons to be recorded in writing, the Controller shall finally dispose
+of an application under this Ordinance as expeditiously as possible but not later than four months of
+the date of the first hearing after the service of summons on the respondent.
+(4) The proceedings of every inquiry shall be deemed to be judicial proceedings within the
+meaning of sections 193 and 228 of the Pakistan Penal Code 1860(Act XLV of 1860).
+
+
+(5) The Controller shall be deemed to be a Civil Court for the purposes of sections 480 and 482
+of the Code of Criminal Procedure, 1898(Act V of 1898).
+
+--- rent_restriction_2001_s26 | Islamabad Rent Restriction Ordinance, 2001 Section 26 ---
+Title: Compensation for frivolous applications and defence
+Text: Compensation for frivolous applications and defence. If in the opinion of the Controller
+or, as the case may be, the appellate authority any party to the proceedings under this Ordinance is
+found guilty of abuse of the process of law by filling frivolous, or vexatious application or by taking
+pleas in defence which are false or intended to prolong the proceedings unnecessarily he or, as the case
+may be, it shall, while passing the final order, award compensation to the other party which shall not
+be less that five thousand rupees or ore than ten thousand rupees.
+
+--- rent_restriction_2001_s27 | Islamabad Rent Restriction Ordinance, 2001 Section 27 ---
+Title: Landlord and tenant to furnish particulars
+Text: Landlord and tenant to furnish particulars. Every landlord and every tenant of building
+or rented land shall furnish to the Controller, or any person authorised by him in that behalf, such
+particulars in respect of such building or rented land as he may, by order, direct.
+
+--- rent_restriction_2001_s28 | Islamabad Rent Restriction Ordinance, 2001 Section 28 ---
+Title: Penalties
+Text: Penalties.— (1) Whoever contravenes, or fails to comply with, any provisions of this
+Ordinance or the rules made thereunder shall, if no other penalty is provided in this Ordinance for such
+contravention or failure, be punishable with fine which may extend to five thousand rupees.
+(2) No Court shall take cognizance of an offence under this section except upon—
+(a) a complaint of facts which constitute such offence filed with the sanction of the
+Controller in writing; and
+(b) a report in writing of such facts made by the Controller.
+
+--- rent_restriction_2001_s29 | Islamabad Rent Restriction Ordinance, 2001 Section 29 ---
+Title: Indemnity
+Text: Indemnity. No suit or other legal proceedings shall lie against the Federal Government or
+the Controller or any authority or person in respect of any thing which is in good faith done or intended
+to be done under this Ordinance.
+
+--- rent_restriction_2001_s30 | Islamabad Rent Restriction Ordinance, 2001 Section 30 ---
+Title: Power to delegate
+Text: Power to delegate. The Federal Government may delegate all or any of its powers under
+this Ordinance to such of its officers as it may deem necessary.
+
+--- rent_restriction_2001_s31 | Islamabad Rent Restriction Ordinance, 2001 Section 31 ---
+Title: Power to make rules
+Text: Power to make rules. The Federal Government may, by notification in the official Gazette,
+make rules for the purpose of carrying out the purposes of this Ordinance.
+
+--- rent_restriction_2001_s32 | Islamabad Rent Restriction Ordinance, 2001 Section 32 ---
+Title: Repeal and savings
+Text: Repeal and savings.—(1) The West Pakistan Urban Rent Restriction Ordinance,
+1959(W.P. Ord.VI of 1959), to the extent of the Islamabad Capital Territory, is hereby repealed.
+(2) Nothing contained in this Ordinance shall be deemed to apply to suits or appeals falling
+within the jurisdiction of the Controller, or the applications relating thereto, which were pending before
+any court immediately before the commencement of this Ordinance and such suits, appeals or
+applications shall continue to be heard and disposed of in accordance with the law applicable to them
+before such commencement.
+___________
+
+================================================================================
+consumers_protection_1995_chunks.jsonl
+================================================================================
+
+--- consumers_protection_1995_s1 | Islamabad Consumers Protection Act, 1995 Section 1 ---
+Title: Short title, extent and commencement
+Text: Short title, extent and commencement.—(1) This Act may be called the
+Islamabad Consumers Protection Act, 1995.
+(2) It extends to the Islamabad Capital Territory.
+(3) It shall come into force at once.
+
+--- consumers_protection_1995_s2_a | Islamabad Consumers Protection Act, 1995 Section 2 ---
+Title: Definitions
+Text: Definitions. In this Act, unless there is anything repugnant in the subject or
+context,—
+(a) “Authority” means the Court of Sessions, Islamabad;
+(b) “complaint” means—
+(i) a consumer;
+(ii) a consumer’s association; and
+(iii) the Federal Government, Chief Commissioner, Islamabad Capital Territory,
+Capital Development Authority, or any person or agency authorized by
+the aforesaid on their behalf to file complaint before the Authority;
+(c) “consumer” means any person who—
+(i) buys goods for a consideration which has been paid or partly paid and
+partly promised to be paid or under any system of deferred payment or
+hire purchase and includes any user of such goods but does not include a
+person who obtains such goods for re-sale or for any commercial purpose;
+or
+(ii) hires any goods or services for a consideration which has been paid or
+promised or partly paid and partly promised or under any system of
+deferred payment and includes any beneficiary of such services.
+(d) “Council” means the Consumers’ Protection Council, Islamabad; established
+under section 3;
+(e) “Services” includes services of any description which is made available to
+potential users and includes the provision of facilities in connection with
+banking, financing, insurance, transport, manufacturing, processing,
+accountancy, supply of electrical, mechanical or any other form of energy,
+boarding or lodging, entertainment, medicine, education, construction
+
+--- consumers_protection_1995_s2_b | Islamabad Consumers Protection Act, 1995 Section 2 ---
+Title: Definitions
+Text: work, amusement, catering, security, or purveying a news or other information,
+and similar other services, but does not include the rendering of any service free
+of charge or under the contract of personal service; and
+(f) “unfair trade practice” means a trade practice which, for the purpose of
+sale, use or supply of any goods, or for provision of any service or for
+their promotion, adopts one or more of the following practices, causes loss or
+injury though hoarding, black-marketing, adulteration, selling of expired drugs,
+food items and commodities unfit for human consumption, or charging for the
+goods and service in excess of the prices fixed by an authority authorized to
+do so under any law for the time being in force or in furtherance of such sale,
+use or supply makes any statement, whether orally or in writing, or by
+chalking on walls or through sign-boards or neon-sign or by distributing
+pamphlets or by publication in any manner, including through electronic media,
+by—
+(i) falsely representing that the goods or, as the case may be,
+services are of a particular standard, quality, quantity, grade,
+composition, style or mode;
+(ii) falsely representing any rebuilt, second-hand, renovated, reconditioned
+or old goods as new goods;
+(iii) falsely representing that the goods or, as the case may be, services
+have sponsorship or approval of the competent agency or authority
+or possesses specified characteristics, performance, accessories,
+uses or benefits which such goods or services do not have;
+(iv) falsely representing that the goods or services offered fulfil the
+prescribed standard fixed by local or international authorities;
+(v) giving misleading representation of the need for, or the usefulness of
+any goods or services;
+(vi) falsely giving to the public any warrantly or guarantee of the
+performance, specification, required ingredients, efficacy or length of
+life of a product or any goods that is not based on an adequate or
+proper tests thereof;
+(vii) falsely offering for sale or on lease any premises, house, shop or
+building with specified facilities or with the promise to deliver
+possession thereof within a specified period or without any escalation
+in price or by falsely representing that such premises, house, shop or
+building is being sold, built or constructed in accordance with the
+approved plans, specification and approval of the concerned
+authorities;
+(viii) misleading the public concerning the price at which a product or
+products or goods or services have been, or are ordinarily sold or
+provided;
+
+--- consumers_protection_1995_s2_c | Islamabad Consumers Protection Act, 1995 Section 2 ---
+Title: Definitions
+Text: (ix) giving false or misleading facts regarding facilities available in
+the private educational institutions or falsely representing that such
+institutions have proper approval of the concerned authorities;
+(x) falsely representing for provision of services by professionals and
+experts, including by doctors, engineers, advocates, mechanics,
+teachers, hakeems and spiritual healers;
+(xi) giving false or misleading facts disparaging the goods, services or trade
+of another person, firms, company or business concern;
+(xii) advertising for the sale or supply at a bargain price of goods or services
+which are not intended to be offered for sale or supply at such price;
+(xiii) offering of gifts, prizes or other items with the intention of not
+providing them as offered or creating the impression that something is
+being given or offered free of charge when it is fully or partly
+covered by the amount charged in the transaction; and
+(xiv) falsely gives description of commodities and services offered through
+mail order.
+
+--- consumers_protection_1995_s3_a | Islamabad Consumers Protection Act, 1995 Section 3 ---
+Title: The Council
+Text: The Council.—(1) As soon as may be, after the commencement of this Act, the
+Federal Government may, by notification in the official Gazette, establish the Consumers
+Protection Council, Islamabad.
+(2) The Council shall consist of the following :—
+(i) The Chairman, to be appointed by the Federal Government Chairman
+from amongst prominent social workers permanently residing
+at Islamabad.
+(ii) Members of Parliament representing Islamabad Capital Member
+Territory;
+(iii) Chief Commissioner, Islamabad Capital Territory, Islamabad; Member
+(iv) Chairman, Capital Development Authority; Member
+(v) three representatives of the Consumers Associations in Member
+Islamabad;
+(vi) a representative of the Ministry of Interior who shall not be Member
+below the rank of Joint Secretary;
+(vii) a representative of the shopkeepers, vendors or manufacturers Member
+as recommended by the Chamber of Commerce and
+Industries, Islamabad;
+(viii) a representative of the Finance Division who shall not be Member
+below the rank of Joint Secretary;
+
+--- consumers_protection_1995_s3_b | Islamabad Consumers Protection Act, 1995 Section 3 ---
+Title: The Council
+Text: (ix) a representative of the Ministry of Health who shall not be Member
+below the rank of Joint Secretary;
+(x) a representative of Ministry of Food, Agriculture and Member
+Livestock who shall not be below the rank of Joint Secretary;
+a representative of the Ministry of Industries and
+(xi) Member
+production who shall not be below the rank of Joint
+Secretary;
+a lady social worker permanently residing at Islamabad to be
+(xii) Member
+appointed by the Federal Government.
+(3) The existence of a vacancy in, or defect in the constitution of, the Council shall not
+invalidate any act or proceedings of the Council.
+
+--- consumers_protection_1995_s4 | Islamabad Consumers Protection Act, 1995 Section 4 ---
+Title: Meetings of the Council
+Text: Meetings of the Council. — (1) The Council shall meet as and when necessary and at
+such time and place as the Chairman may fix:
+Provided that not more than a period of two months shall intervene between the two
+meetings of the Council.
+(2) In absence of the Chairman, the Members present in the meeting shall elect one of the
+members to act as Chairman.
+(3) The quorum of the meeting of the Council shall be four members.
+
+--- consumers_protection_1995_s5 | Islamabad Consumers Protection Act, 1995 Section 5 ---
+Title: Objects and functions of the Council, etc
+Text: Objects and functions of the Council, etc.―(1) The objects and functions of the Council
+shall be to determine, promote and protect rights of consumers, including—
+(a) the right of protection against marketing of goods which are hazardous to life and
+property;
+(b) the right of information about the quality, quantity, potency, purity, standard and
+price of goods and services;
+(c) the right of access to a variety of goods at competitive prices;
+(d) the right for redressal against unfair trade practices of unscrupulous exploitation of
+consumers;
+(e) the right of Consumers’ education; and
+(f) the right of easy availability of essential services.
+(2) The Council shall be responsible for formulation of the policies for promotion and
+protection of the rights of consumers, fair and honest trade practices by the manufacturers, producers
+and suppliers of goods and services in relation to interest of consumers and their effective
+implementation;
+(3) For promotion and protection of the interests of consumers, the Council shall coordinate
+
+between the Government, manufacturers, producers, suppliers and consumers.
+
+--- consumers_protection_1995_s6 | Islamabad Consumers Protection Act, 1995 Section 6 ---
+Title: Authority
+Text: Authority.—(1) The Authority shall receive complaints of the consumers and those made
+on behalf of the council for investigation and determination thereof.
+(2) The Police, Capital Development Authority and other agencies of the Federal Government
+and Islamabad Capital Territory Administration shall act in aid of the Authority for performance of
+its functions under this Act.
+
+--- consumers_protection_1995_s7 | Islamabad Consumers Protection Act, 1995 Section 7 ---
+Title: Prohibition of false advertisement etc
+Text: Prohibition of false advertisement etc.—(1) Notwithstanding anything contained in any
+other law for the time being in force, no company, firm or person shall advertise in any manner
+not authorised by law for the sale or hiring of goods or services or any property, movable or
+immovable, or solicit deposits for repayment at higher rates of profits or interest and thereby causes
+loss to any consumer, whether financial or otherwise.
+(2) Notwithstanding any punishment provided for making misrepresentation, false or
+misleading advertisement in any other law for the time being in force, the company, firm or a person
+making such advertisement shall be liable to pay such compensation as the Authority may direct for
+causing loss to the person affected by such advertisement.
+
+--- consumers_protection_1995_s8 | Islamabad Consumers Protection Act, 1995 Section 8 ---
+Title: Procedure for disposal of the complaints
+Text: Procedure for disposal of the complaints.—(1) A complainant may in respect of any
+goods sold or delivered or any service provided or supplied or against any unfair trade practice file a
+complaint with the Authority.
+(2) The Council may, in the case of any unfair trade practice coming to its notice, directly
+make complaint to the Authority through an officer authorised by it.
+(3) Where on examination of the complaint received under sub- section (1) or sub-
+section (2), the Authority is of the opinion that any right of the consumer has been infringed, it
+shall cause the notice of the complaint to be served on the respondent who shall be required to give
+his reply within a period of seven days.
+(4) After considering the complaint and the reply of the respondent and after providing the
+parties and opportunity of being heard, or if no reply is received and after such enquiry as the
+Authority may deem appropriate it may pass such orders as the circumstance may require.
+
+--- consumers_protection_1995_s8A | Islamabad Consumers Protection Act, 1995 Section 8A ---
+Title: Power to try summarily
+Text: Power to try summarily.―(1)Without prejudice to the foregoing provisions and in
+addition to the powers exercisable by the Authority where any right of a consumer is infringed or
+contravened by way of profiteering, hoarding, black- marketing, adulteration of food items, selling of
+expired items of food and other item unfit for human consumption or charging for goods and services
+in excess of the prices fixed by the competent authority under any law for the time being in force, it
+shall be tried by a special Magistrate appointed under section 14A of the Code of Criminal
+Procedure, 1898, (Act VI of 1898) in a summary manner as provided in sections 262 to 265 of the
+said Code:
+Provided that sub-section (2) of section 265, shall not apply.
+(2) If a Special Magistrate has reason to believe that any infringement or contravention of any
+right of consumer as stated in sub-section (1) punishable under this Act has been committed by any
+person, he may enter the place or premises where the infringement or contravention has been
+committed and try the same or the spot and punish the defaulter within imprisonment which may
+extend to six months or fine which may extend to fifty thousand rupees or with both.
+
+
+(3) Any person aggrieved by the order of special Magistrate may, within fifteen days prefer
+an appeal to the Authority.]
+
+--- consumers_protection_1995_s9 | Islamabad Consumers Protection Act, 1995 Section 9 ---
+Title: Penalties
+Text: Penalties.—(1) Where any right of consumer required to be protected under section 5 of
+the Act is in any way infringed, the person responsible for such infringement shall be punished
+with imprisonment which may extend to two years, or with fine which may extend to forty
+thousand rupees, or with both.
+(2) Whoever makes advertisement through print or electronic-media or by chalking on walls
+or in any other manner in contravention of section 7, he shall be punished with imprisonment which
+may extend to two years, or with fine which may extend to thirty thousand rupees, or with both.
+(3) The Authority may, where it deems appropriate, order for payment of compensation to the
+consumer to the extent the consumer has suffered any damage or loss through any unfair trade
+practice.
+(4) The Authority may, where it deems necessary for protection of the rights of other
+consumers, order for confiscation of any goods or material or direct for their destruction.
+
+--- consumers_protection_1995_s10 | Islamabad Consumers Protection Act, 1995 Section 10 ---
+Title: Appeal
+Text: Appeal. An appeal against the order of Authority shall lie to the High Court and the
+provisions of the Code of Criminal Procedure, 1898 (V of 1898) in respect of appeals to the High
+Court shall, mutatis mutandis, apply.
+
+--- consumers_protection_1995_s11 | Islamabad Consumers Protection Act, 1995 Section 11 ---
+Title: Immunity of the Council, etc
+Text: Immunity of the Council, etc. No suit, prosecution and other legal proceedings shall
+lie against the Council, its members, the Authority and other officers and authorities acting under
+the directions of the Council or, as the case may be, the Authority in expect of anything done under
+the provisions of this Act or any rules or orders made thereunder.
+
+--- consumers_protection_1995_s12 | Islamabad Consumers Protection Act, 1995 Section 12 ---
+Title: Rules
+Text: Rules. The Federal Government may, by notification in the official Gazette, make rules
+for carrying out the purposes of this Act.
+_______________
+
+================================================================================
+contract_act_1872_chunks.jsonl
+================================================================================
+
+--- contract_act_1872_s2_a | Contract Act, 1872 Section 2 ---
+Title: Interpretation clause
+Text: Interpretation clause. In this Act the following words and expressions are used in the
+following senses, unless a contrary intention appears from the context :____
+(a) When one person signifies to another his willingness to do or to abstain from
+doing anything, with a view to obtaining the assent of that other to such act or
+abstinence, he is said to make a proposal:
+(b) When the person to whom the proposal is made signifies his assent thereto, the
+proposal is said to be accepted. A proposal, when accepted becomes a
+promise:
+(c) The person making the proposal is called the “promisor,” and the person
+accepting the proposal is called the “promisee”:
+(d) When, at the desire of the promisor, the promisee or any other person has done
+or abstained from doing, or does or abstains from doing, or promises to do or
+to abstain from doing, something, such act or abstinence or promise is called a
+consideration for the promise:
+(e) Every promise and every set of promises, forming the consideration for each
+other, is an agreement:
+(f) Promises which form the consideration or part of the consideration for each
+other are called reciprocal promises:
+
+--- contract_act_1872_s10 | Contract Act, 1872 Section 10 ---
+Title: What agreements are contracts
+Text: What agreements are contracts. All agreements are contracts if they are made by the
+free consent of parties competent to contract, for a lawful consideration and with a lawful object, and
+are not hereby expressly declared to be void.
+Nothing herein contained shall affect any law in force in 1[Pakistan], and not hereby
+expressly repealed, by which any contract is required to be made in writing or in the presence of
+witnesses, or any law relating to the registration of documents.
+
+--- contract_act_1872_s16_a | Contract Act, 1872 Section 16 ---
+Title: “Undue influence” defined
+Text: “Undue influence” defined.—(1) A contract is said to be induced by “undue in-
+fluence” where the relations subsisting between the parties are such that one of the parties is in a
+position to dominate the will of the other and uses that position to obtain an unfair advantage over
+the other.
+(2) In particular and without prejudice to the generality of the foregoing principle, a person is
+deemed to be in a position to dominate the will of another___
+(a) where he holds a real or apparent authority over the other or where he stands
+in a fiduciary relation to the other: or
+
+--- contract_act_1872_s25_a | Contract Act, 1872 Section 25 ---
+Title: Agreement without consideration void, unless it is in writing and registered, or is a promise to compensate for something done, or is a promise to pay a debt barred by limitation law
+Text: Agreement without consideration void, unless it is in writing and registered, or is a
+promise to compensate for something done, or is a promise to pay a debt barred by limitation
+law. An agreement made without consideration is void, unless—
+(1) it is expressed in writing and registered under the law for the time being in force for the
+registration of l[documents], and is made on account of natural love and affection between
+parties standing in a near relation to each other ; or unless
+(2) it is a promise to compensate, wholly or in part, a person who has already voluntarily
+done something for the promisor, or something which the promisor was legally
+compellable to do; or unless
+(3) it is a promise, made in writing and signed by the person to be charged therewith, or by
+his agent generally or specially authorized in that behalf, to pay wholly or in part a debt of which the
+creditor might have enforced payment but for the law for the limitation of suits.
+In any of these cases, such an agreement is a contract.
+Explanation 1.___Nothing in this section shall affect the validity, as between the donor and
+donee, of any gift actually made.
+Explanation 2.___An agreement to which the consent of the promisor is freely given is not
+void merely because the consideration is inadequate; but the inadequacy of the consideration may be
+taken into account by the Court in determining the question whether the consent of the promisor was
+freely given.
+
+--- contract_act_1872_s56_a | Contract Act, 1872 Section 56 ---
+Title: Agreement to do impossible act
+Text: Agreement to do impossible act. An agreement to do an act impossible in itself is void.
+Contract to do act afterwards becoming impossible or unlawful. A contract to do an act
+which, after the contract is made, becomes impossible, or, by reason of some event which the
+promisor could not prevent, unlawful, becomes void when the act becomes impossible or unlawful.
+Compensation for loss through non-performance of act known to be impossible or
+unlawful. Where one person has promised to do something which he knew, or, with reasonable
+diligence, might have known, and which the promisee did not know to be impossible or unlawful,
+such promisor must make compensation to such promisee for any loss which such promisee sustains
+through the non-performance of the promise.
+Illustrations
+(a) A agrees with B to discover treasure by magic. The agreement is void.
+(b) A and B contract to marry each other. Before the time fixed for the marriage,
+A goes mad. The contract becomes void.
+
+--- contract_act_1872_s73_c | Contract Act, 1872 Section 73 ---
+Title: Compensation for loss or damage caused by breach of contract
+Text: (i) A delivers to B, a common carrier, a machine, to be conveyed, without delay, to
+A’s mill informing B that his mill is stopped for want of the machine. B
+unreasonably delays the delivery of the machine, and A, in consequence, loses a
+profitable contract with the Government. A is entitled to receive from B, by way
+of compensation, the average amount of profit which would have been made by
+the working of the mill during the time that delivery of it was delayed, but not the
+loss sustained through the loss of the Government contract.
+(j) A, having contracted with B to supply B with 1,000 tons of iron at 100 rupees a
+ton, to be delivered at a stated time, contracts with C for the purchase of 1,000
+tons of iron at 80 rupees a ton, telling C that he does so for the purpose of
+performing his contract with B. C fails to perform his contract with A, who
+cannot procure other iron, and B, in consequence, rescinds the contract. C must
+pay to A 20,000 rupees, being the profit which A would have made by the
+performance of his contract with B.
+(k) A contracts with B to make and deliver to B, by a fixed day, for a specified price,
+a certain piece of machinery. A does not deliver the piece of machinery at the
+time specified, and, in consequence of this, B is obliged to procure another at a
+higher price than that which he was to have paid to A, and is prevented from
+performing a contract which B had made with a third person at the time of his
+contract with A (but which had not been then communicated to A), and is
+compelled to make compensation for breach of that contract. A must pay to B by
+way of compensation, the difference between the contract price of the piece of
+machinery and the sum paid by B for another, but not the sum paid by B to the
+third person by way of compensation.
+(l) A, a builder, contracts to erect and finish a house by the first of January, in
+order that B may give possession of it at that time to C, to whom B has con-
+tracted to let it. A is informed of the contract between B and C. A builds the
+house so badly that, before the first of January, if falls down and has to be
+rebuilt by B, who, in consequence, loses the rent which he was to have
+received from C, and is obliged to make compensation to C for the breach of
+his contract. A must make compensation to B for the cost of rebuilding the
+house, for the rent lost, and for the compensation made to C.
+(m) A sells certain merchandise to B, warranting it to be of a particular quality,
+and B, in reliance upon this warranty, sells it to C with a similar warranty. The
+goods prove to be not according to the warranty, and B becomes liable to pay
+C a sum of money by way of compensation. B is entitled to be reimbursed this
+sum by A.
+(n) A contracts to pay a sum of money to B on a day specified. A does not pay the
+money on that day; B, in consequence of not receiving the money on that day,
+is unable to pay his debts, and is totally ruined. A is not liable to make good to
+B anything except the principal sum he contracted to pay, together with
+interest up to the day of payment.
+(o) A contracts to deliver 50 maunds of saltpeter to B on the first of January, at a
+certain price. B afterwards, before the first of January, contracts to sell the
+
+--- contract_act_1872_s124 | Contract Act, 1872 Section 124 ---
+Title: “Contract of indemnity” defined
+Text: “Contract of indemnity” defined. A contract by which one party promises to save the
+other from loss caused to him by the conduct of the promisor himself, or by the conduct of any other
+person, is called a “contract of indemnity”.
+Illustration
+A contracts to indemnify B against the consequences of any proceedings which C may take
+against B in respect of a certain sum of 200 rupees. This is a contract of indemnity.
+
+--- contract_act_1872_s126 | Contract Act, 1872 Section 126 ---
+Title: “Contract of guarantee”, “surety”, “principal debtor” and “creditor”
+Text: “Contract of guarantee”, “surety”, “principal debtor” and “creditor”. A “contract
+of guarantee” is a contract to perform the promise, or discharge the liability, of a third person in case
+of his default. The person who gives the guarantee is called the “surety”: the person in respect of
+whose default the guarantee is given is called the “principal debtor”, and the person to whom the
+guarantee is given is called the “creditor”. A guarantee may be either oral or written.
+
+--- contract_act_1872_s148 | Contract Act, 1872 Section 148 ---
+Title: “Bailment”, “bailor”, and “bailee” defined
+Text: “Bailment”, “bailor”, and “bailee” defined. A “bailment” is the delivery of goods by
+one person to another for some purpose, upon a contract that they shall, when the purpose is
+accomplished, be returned or otherwise disposed of according to the directions of the person
+delivering them. The person delivering the goods is called the “bailor”. The person to whom they are
+delivered is called the “bailee”.
+Explanation.—If a person already in possession of the goods of another contracts to hold
+them as a bailee, he thereby becomes the bailee, and the owner becomes the bailor, of such goods al-
+though they may not have been delivered by way of bailment.
+
+--- contract_act_1872_s172 | Contract Act, 1872 Section 172 ---
+Title: “Pledge,” “pawnor”, and “pawnee” defined
+Text: “Pledge,” “pawnor”, and “pawnee” defined. The bailment of goods as security for
+payment of a debt or performance of a promise is called “pledge”. The bailor is in this case called the
+“pawnor”. The bailee is called the “pawnee”.
+
+--- contract_act_1872_s182 | Contract Act, 1872 Section 182 ---
+Title: “Agent” and “principal” defined
+Text: “Agent” and “principal” defined. An “agent” is a person employed to do any act for
+another or to represent another in dealings with third persons. The person for whom such act is done,
+or who is so represented, is called the “principal”.
+
+--- contract_act_1872_s201 | Contract Act, 1872 Section 201 ---
+Title: Termination of agency
+Text: Termination of agency. An agency is terminated by the principal revoking his
+authority; or by the agent renouncing the business of the agency; or by the business of the agency
+being completed ; or by either the principal or agent dying or becoming of unsound mind; or by the
+principal being adjudicated an insolvent under the provisions of any Act for the time being in force
+for the relief of insolvent debtors.
+
+================================================================================
+industrial_relations_2012_chunks.jsonl
+================================================================================
+
+--- industrial_relations_2012_s1 | Industrial Relations Act, 2012 Section 1 ---
+Title: Short title, extent, application and commencement
+Text: Short title, extent, application and commencement.— (1) This Act may be called the
+Industrial Relations Act, 2012.
+(2) Subject to sub-section (3), it extends to the whole of Pakistan.
+(3) It shall apply to all persons employed in any establishment or industry, in the Islamabad
+Capital Territory or carrying on business in more than one province, but shall not apply to any person
+employed—
+(a) in the Police or any of the Defence Services of Pakistan or any services or
+installations exclusively connected with the Armed Forces of Pakistan including
+an Ordnance Factory maintained by the Federal Government;
+(b) in the administration of the State other than those employed as workmen;
+(c) as a member of the Security Staff of the Pakistan International Airlines
+Corporation or drawing wages in pay group not lower than Group V in the
+
+establishment of that Corporation as the Federal Government may, in the public
+interest or in the interest of security of the Airlines, by notification in the official
+Gazette, specify in this behalf;
+(d) by the Pakistan Security Printing Corporation or the Security Papers Limited; and
+(e) by an establishment or institution for the treatment or care of sick, infirm,
+destitute or mentally unfit persons excluding those run on commercial basis.
+(4) It shall come into force at once.
+
+--- industrial_relations_2012_s2_b | Industrial Relations Act, 2012 Section 2 ---
+Title: Definitions
+Text: (c) in relation to an establishment run by or under the authority of any
+department of the Federal Government, the authority appointed in this
+behalf or, where no authority is so appointed, the Head of the department;
+(d) in relation to an establishment run by or on behalf of a local authority, the
+officer appointed in this behalf, or where no officer is so appointed, the
+chief executive officer of that authority;
+Explanation.—For the purpose of distinction from the category of
+“workers” or “workmen”, officers and employees of a department of the
+Federal Government who belong to the superior, managerial, secretarial,
+directorial, supervisory or agency staff and who have been notified for this
+purpose in the official Gazette shall be deemed to fall within the category
+of “employers”; and
+(e) in relation to any other establishment, the proprietor of such establishment
+and every director, manager, secretary, agent or officer or person
+concerned with the management of the affairs thereof;
+(x) “establishment” means any office, firm, factory, society, undertaking, company,
+shop or enterprise, which employs workmen directly or through a contractor for
+the purpose of carrying on any business or industry and includes all its
+departments and branches in the Islamabad Capital Territory or falling in more
+than one province, whether situated in the same place or in different places and
+except in Section 62 includes a collective bargaining unit, if any, constituted by
+any establishment or group of establishments;
+(xi) “executive” means the body, by whatever name called, to which the management
+of the affairs of a trade union is entrusted by its constitution;
+(xii) “Government” means the Federal Government;
+(xiii) “Group of establishments” means establishments belonging to the same employer
+and the same industry;
+(xiv) “illegal lock-out” means a lock-out declared, commenced or continues otherwise
+than in the provisions of this Act;
+(xv) “illegal strike” means a strike declared, commenced or continues otherwise than
+in accordance with the provisions of this Act;
+(xvi) “industrial dispute” means any dispute or difference between employers and
+employers or between employers and workmen or between workmen and
+workmen which is connected with the employment or non-employment or the
+terms of employment or the conditions of work of any person;
+
+--- industrial_relations_2012_s17 | Industrial Relations Act, 2012 Section 17 ---
+Title: Transfer, etc., of officer of trade union during pendency of application for registration
+Text: Transfer, etc., of officer of trade union during pendency of application for
+registration.— Save with the prior permission of the Registrar, no officer or member of a trade union of
+workmen shall be transferred, discharged, dismissed or otherwise punished during the pendency of an
+
+application for registration of the trade union with the Registrar, provided that the union has notified the
+names of its officers and members to the employer in writing.
+
+--- industrial_relations_2012_s31_b | Industrial Relations Act, 2012 Section 31 ---
+Title: Unfair labour practices on the part of employers
+Text: (f) compel or attempt to compel any officer of the collective bargaining agent to
+arrive at a settlement by using intimidation, coercion, pressure, threat,
+confinement to a place, physical injury, disconnection of water, power and
+telephone facilities and such other methods;
+(g) interfere with or in any way influence the balloting for the determination of the
+Collective Bargaining Agent;
+(h) recruit any new workman during the period of a notice of strike under Section 41
+or during the currency of a strike which is not illegal except where the Conciliator
+having been satisfied that complete cessation of work is likely to cause serious
+damage to the machinery or installation, has permitted temporary employment of
+a limited number of workmen in the section where the damage is likely to occur;
+(i) close down the whole of the establishment in contravention of Standing Order 11-
+A of the industrial and Commercial Employment (Standing Orders) Act, 1968
+(W.P. Ord. VI of 1968); or
+(j) Commence, continue, instigate or incite others to take part in or expend or supply
+money or otherwise act in furtherance or support of, an illegal lockout.
+(2) Nothing in sub-section (1) shall be deemed to preclude an employer from requiring that a
+person upon his appointment or promotion to managerial position shall cease to be, and shall be
+disqualified from being, a member or officer of a trade union of workmen.
+
+--- industrial_relations_2012_s44_b | Industrial Relations Act, 2012 Section 44 ---
+Title: Procedure in cases of illegal strikes or lock-out
+Text: (6) The Commission may, within ten days following the day on which it receives a report under
+sub-section (1), and after considering the report and hearing such of the parties as may appear before it,
+order the strike to be called off or the lock-out to be lifted.
+(7) If the employer contravenes the order of the Commission under sub-section (6) and the
+Commission is satisfied that the continuance of the lock-out is causing serious hardship to the
+community or is prejudicial to the national interest, it may issue an order for the attachment of the
+establishment and for the appointment of an official receiver for such period as it deems fit, and such
+period may be varied from time to time.
+(8) The official receiver shall exercise the powers of management and may transact business,
+enter into contracts, give valid discharge of all moneys received and do or omit to do all such acts as are
+necessary for conducting the business of the establishment.
+(9) The Commission may, in appointing and regularizing the work of an official receiver
+exercise the powers of a Civil Court under the Code of Civil Procedure, 1908 (Act V of 1908).
+(10) If the workers contravene the order of the Commission under sub-section (6), the
+Commission may pass orders of dismissal against all or any of the striking workers and, notwithstanding
+anything to the contrary contained in this Act, if the Commission, after holding such inquiry as it deems
+fit, records its finding that any registered trade union has committed or abetted the commission of such
+contravention, the finding shall have the effect of cancellation of the registration of such trade union and
+debarring all officers of such trade union from holding office in that or in any other trade union for the
+un-expired term of their offices and for the term immediately following:
+Provided that the Court may review its orders if good and sufficient cause is shown by an
+affected worker within seven days of such orders of dismissal.
+
+--- industrial_relations_2012_sPublic Utility Services, Item 1 | Industrial Relations Act, 2012 Section Public Utility Services, Item 1 ---
+Title: The generation, production, manufacture, or supply of electricity, gas, oil or water to the public
+Text: The generation, production, manufacture, or supply of electricity, gas, oil or water to the
+public.
+
+--- industrial_relations_2012_sRights and Duties, Employer Item a | Industrial Relations Act, 2012 Section Rights and Duties, Employer Item a ---
+Title: Right to conduct business
+Text: Right to conduct business.— The employer has the right to manage, control and
+use enterprise property and conduct its business in any manner considered prudent
+and satisfactory by it.
+
+--- industrial_relations_2012_sRights and Duties, Worker Item b | Industrial Relations Act, 2012 Section Rights and Duties, Worker Item b ---
+Title: Right to Freedom of association and collective bargaining and other rights secured or guaranteed under the Industrial Relations Act, 2011, and other laws
+Text: Right to Freedom of association and collective bargaining and other rights
+secured or guaranteed under the Industrial Relations Act, 2011, and other
+laws.— Worker has unfettered right to enjoy the benefits guaranteed to him under
+the law, rules, settlement, agreement, award and in line with the principles of
+social justice.
+
+--- industrial_relations_2012_sRights and Duties, Worker Item d | Industrial Relations Act, 2012 Section Rights and Duties, Worker Item d ---
+Title: Mutual obligations of employers and workers,— (1) Both employers and workers will promote and foster an atmosphere of trust confidence and understanding for each others’ viewpoint and will at the first place make every effort not to let conflict arise among their relationship and if and when a conflict arises they will make every effort to resolve the same by bilateral negotiation at the establishment level
+Text: Mutual obligations of employers and workers,— (1) Both employers and
+workers will promote and foster an atmosphere of trust confidence and
+understanding for each others’ viewpoint and will at the first place make every
+effort not to let conflict arise among their relationship and if and when a conflict
+arises they will make every effort to resolve the same by bilateral negotiation at
+the establishment level.
+(ii) Both employers and workers will accept the same degree of responsibility
+for industrial relations as for other functions within their respective
+establishment and will establish formal and informal climate of
+communication and social dialogue on at the establishment level for
+discharging the responsibility.
+(iii) Both employers and workers will strive to develop good industrial
+relations within the framework of efficiency in the establishment.
+(iv) Both employers and workers take all reasonable steps to ensure
+compliance with agreements and agreed procedures so that the objectives
+of productivity and growth are served in atmosphere of industrial peace.
+(v) Both employers and workers in their mutual interaction will demonstrate
+mutual respect for each other and will not indulge in any act or insinuation
+to show person disrespect in any form in keeping with the Islamic tradition
+of love, fraternity, brotherhood and accepted social norms and civilized
+society.
+
+================================================================================
+standing_orders_1968_chunks.jsonl
+================================================================================
+
+--- standing_orders_1968_ssch1_a | West Pakistan Industrial & Commercial Employment (Standing Orders) Ordinance, 1968 Section Standing Order 1 ---
+Title: Classification of workmen.– (a) Workmen shall be classified as__ (1) permanent, (2) probationers, (3) badlis, (4) temporary, (5) apprentices
+Text: Classification of workmen.– (a) Workmen shall be classified as__
+(1) permanent,
+(2) probationers,
+(3) badlis,
+(4) temporary,
+(5) apprentices.
+1[(6) contract worker].
+(b) A “permanent workman” is a workman who has been engaged on work of permanent nature
+likely to last more than nine months and has satisfactorily completed a probationary period of three
+months in the same or another occupation in the industrial or commercial establishment, including
+breaks due to sickness, accident, leave, lock-out, strike (not being an illegal lock-out or strike) or
+involuntary closure of the establishment 2[and includes a badli who has been employed for a continues
+period of three months or for one hundred and eighty-three days during any period of twelve
+consecutive months].
+(c) A “probationer” is a workman who is provisionally employed to fill a permanent vacancy
+in a post and has not completed three months service therein. If a permanent employee is employed as
+a probationer in a higher post he may, at any time during the probationary period of three months, be
+reverted to his old permanent post.
+(d) A “badli” is a workman who is appointed in the post of a permanent workman or
+probationer, who is temporarily absent.
+(e) A “temporary workman” is a workman who has been engaged for work which is of an
+essentially temporary nature likely to be finished within a period not exceeding nine months.
+3[(f) An “apprentice” is a person who is an apprentice within the meaning of the Apprenticeship
+Ordinance, 1962 (LVI of 1962);]
+
+--- standing_orders_1968_ssch2A | West Pakistan Industrial & Commercial Employment (Standing Orders) Ordinance, 1968 Section Standing Order 2A ---
+Title: Terms and conditions of service to be given in writing:__ Every workman at the time of his appointment, transfer or promotion shall be provided with an order in writing, showing the terms and conditions of his service.]
+Text: Terms and conditions of service to be given in writing:__ Every workman at the time
+of his appointment, transfer or promotion shall be provided with an order in writing, showing the terms
+and conditions of his service.]
+
+--- standing_orders_1968_ssch5 | West Pakistan Industrial & Commercial Employment (Standing Orders) Ordinance, 1968 Section Standing Order 5 ---
+Title: Publication of wage rates.– Notices specifying the rates of wages payable to all classes of workmen and for all classes of work shall be displayed on the said notice boards
+Text: Publication of wage rates.– Notices specifying the rates of wages payable to all classes of
+workmen and for all classes of work shall be displayed on the said notice boards.
+
+================================================================================
+shops_establishment_1969_chunks.jsonl
+================================================================================
+
+--- shops_establishment_1969_s12_a | West Pakistan Shops & Establishment Ordinance, 1969 Section 12 ---
+Title: Claims arising out of delay in payment of wages and penalty for malicious or vexatious claims
+Text: Claims arising out of delay in payment of wages and penalty for malicious or vexatious
+claims.__ (1) Government may, by notification in the official Gazette, appoint any person to be the
+Authority to hear and decide for any specified area all claims arising out of delay in the payment or
+non-payment of the wages of employees in that area.
+(2) When contrary to the provisions of this Ordinance, wages of any employee have been
+delayed or withheld, such employee himself or through any other person, whom he may authorise in
+this behalf, may within four months from the day on which such payment was to be made, apply to the
+Authority appointed under sub-section (1):
+Provided that an application may be admitted after the said period of four months but not later
+than six months, if the applicant satisfies the Authority that he had sufficient cause for not making the
+application within such period.
+
+--- shops_establishment_1969_s19 | West Pakistan Shops & Establishment Ordinance, 1969 Section 19 ---
+Title: Termination of employment.– (1) For terminating employment of a permanent employee, one month’s notice in writing shall be given either by the employer or by the employee and in lieu of notice, one month’s wages calculated on the basis of average of wages earned during the preceding three months shall be paid
+Text: Termination of employment.– (1) For terminating employment of a permanent employee,
+one month’s notice in writing shall be given either by the employer or by the employee and in lieu of
+notice, one month’s wages calculated on the basis of average of wages earned during the preceding
+three months shall be paid.
+(2) No temporary employee, whether monthly rated, weekly rated or daily rated, and no
+apprentice shall be entitled to any notice or pay in lieu thereof if his services are terminated, but the
+services of a temporary employee shall not be terminated as a punishment unless he has been given an
+opportunity of explaining the charges levelled against him.
+
+--- shops_establishment_1969_s25 | West Pakistan Shops & Establishment Ordinance, 1969 Section 25 ---
+Title: Appointment of Chief Inspector, Deputy Chief Inspectors and Inspectors.– (1) Government may, by notification in the official Gazette, appoint__ (a) a Chief Inspector of Shops for the whole of the Province; (b) Deputy Chief Inspectors of Shops for such areas as may be notified; and (c) such persons or class of persons as it thinks fit to be Inspectors for the purposes of this Ordinance within such local limits as may be specified by the Chief Inspector of Shops
+Text: Appointment of Chief Inspector, Deputy Chief Inspectors and Inspectors.– (1)
+Government may, by notification in the official Gazette, appoint__
+(a) a Chief Inspector of Shops for the whole of the Province;
+(b) Deputy Chief Inspectors of Shops for such areas as may be notified; and
+(c) such persons or class of persons as it thinks fit to be Inspectors for the purposes
+of this Ordinance within such local limits as may be specified by the Chief
+Inspector of Shops.
+(2) The Chief Inspector of Shops and the Deputy Chief Inspectors of Shops__
+(a) shall supervise the work of Inspectors appointed under clause (c) of sub-section
+(1) in such manner as may be prescribed; and
+(b) may exercise all or any of the powers of an Inspector.
+(3) The Chief Inspector of Shops, Deputy Chief Inspectors of Shops and Inspectors appointed
+under sub-section (1) shall be deemed to be public servants within the meaning of section 21 of the
+Pakistan Penal Code (XLV of 1860).
+
+================================================================================
+factories_act_1934_chunks.jsonl
+================================================================================
+
+--- factories_act_1934_s2_a | Factories Act, 1934 Section 2 ---
+Title: Definitions
+Text: Definitions.___In this Act, unless there is anything repugnant in the subject or context,___
+(a) “adolescent” means a person who has completed his fifteenth but has not
+completed his seventeenth year ;
+(b) “adult” means a person who has completed his seventeenth year ;
+(c) “child” means a person who has not completed his fifteenth year ;
+(d) “day” means a period of twenty-four hours beginning at midnight ;
+(e) “week” means a period of seven days beginning at midnight on Saturday night ;
+(f) “power” means electrical energy, and any other form of energy which is
+mechanically transmitted and is not generated by human or animal agency ;
+
+--- factories_act_1934_s33D | Factories Act, 1934 Section 33D ---
+Title: Floors, stairs and means of access
+Text: Floors, stairs and means of access.___In every factory___
+(a) all floors, stairs, passages and gangways shall be of sound construction and
+properly maintained and where it is necessary to ensure safety, steps, stairs,
+ladders, passages and gangways shall be provided with substantial handrails ;
+(b) there shall so far as is reasonably practicable be provided and maintained safe
+means of access to every place at which any person is at any time required to
+work ;
+(c) all places of work from which a worker may be liable to fall a distance
+exceeding three feet and six inches shall be provided with fencing or there
+suitable safeguards ; and
+(d) adequate provision shall be made for the drainage of floors in wet processes and
+for the use of slatted stands and platforms.
+
+--- factories_act_1934_s47_b | Factories Act, 1934 Section 47 ---
+Title: Extra pay for overtime
+Text: 1[Explanation.___In this sub-section, ‘ordinary rate of pay’ means all remuneration capable of
+being expressed in terms of money which would, if the terms of the contract of employment, express
+or implied, were fulfilled, be payable to a worker in respect of his employment or of work done in such
+employment, but does not include___
+(i) the value of any house-accommodation, supply of light, water, medical
+attendance or other amenity ;
+(ii) any contribution paid by the employer to any pension fund or provident fund ;
+(iii) any travelling allowance or the value of travelling concession ; or
+(iv) any gratuity, bonus or share in the profits of the factory.]
+(3) Where any workers are paid on a piece rate basis, the 2[Provincial Government] in
+consultation with the industry concerned may for the purposes of this section fix time rates as nearly
+as possible equivalent to the average rate of earnings of those workers, and the rates so fixed shall be
+deemed to be the ordinary rates of those workers for the purposes of this section.
+(4) The 2[Provincial Government) may prescribe the registers that shall be maintained in a
+factory for the purpose of securing compliance with the provisions of this section.
+
+--- factories_act_1934_s49C | Factories Act, 1934 Section 49C ---
+Title: Pay during annual holidays___Without prejudice to the conditions governing the day or days, if any, on which the worker is entitled to a holiday under sub-section (1) of section 35, the worker shall, for the remaining days of the holidays allowed to him under section 49B, be paid at a rate equivalent to the daily average of his wages as defined in the Payment of Wages Act, 1936, for the days on which he actually worked during the preceding three months, exclusive of any earning in respect of overtime
+Text: Pay during annual holidays___Without prejudice to the conditions governing the day or
+days, if any, on which the worker is entitled to a holiday under sub-section (1) of section 35, the worker
+shall, for the remaining days of the holidays allowed to him under section 49B, be paid at a rate
+equivalent to the daily average of his wages as defined in the Payment of Wages Act, 1936, for the
+days on which he actually worked during the preceding three months, exclusive of any earning in
+respect of overtime.
+
+--- factories_act_1934_s51 | Factories Act, 1934 Section 51 ---
+Title: Non-adult workers to carry tokens giving reference to certificates of fitness
+Text: Non-adult workers to carry tokens giving reference to certificates of fitness.___No child
+who has completed his 2[fourteenth] year and no adolescent shall be allowed to work in any factory
+unless___
+(a) a certificate of fitness granted to him under section 52 is in the custody of the
+manager of the factory, and
+(b) he carries while he is at work a token giving a reference to such certificate.
+
+--- factories_act_1934_s67 | Factories Act, 1934 Section 67 ---
+Title: Penalty for using false certificate
+Text: Penalty for using false certificate.___Whoever knowingly uses or attempts to use, as a
+certificate granted to himself under section 52, a certificate granted to another person under that
+section, or who, having procured such a certificate, knowingly allows it to be used, or an attempt to
+use it to be made, by another person, shall be punishable with fine which may extend to twenty rupees.
+
+--- factories_act_1934_s82 | Factories Act, 1934 Section 82 ---
+Title: 3[Repealed] 3[Repealed] ___________ DATED
+Text: 3[Repealed]
+3[Repealed]
+___________
+DATED. 05-05-2025

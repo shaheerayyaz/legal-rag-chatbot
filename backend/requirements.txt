@@ -1,0 +1,26 @@
+fastapi==0.115.0
+uvicorn[standard]==0.32.0
+pydantic==2.9.2
+pydantic-settings==2.5.2
+python-dotenv==1.0.1
+pdfplumber==0.11.4
+langdetect==1.0.9
+
+# Retrieval stack
+chromadb==0.5.15
+sentence-transformers==3.2.1
+rank-bm25==0.2.2
+
+# Reranking
+# cross-encoder ships inside sentence-transformers, no separate package needed
+
+# LLM calls (Groq free tier)
+groq==1.6.0
+httpx==0.28.1
+
+# Utilities
+numpy==1.26.4
+tqdm==4.66.5
+
+
+tokenizers==0.22.2

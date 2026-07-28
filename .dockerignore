@@ -1,0 +1,10 @@
+data/raw/
+data/processed/*.txt
+**/__pycache__/
+**/*.pyc
+.venv/
+frontend/node_modules/
+frontend/dist/
+.env
+*.md
+!README.md
