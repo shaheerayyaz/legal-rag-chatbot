@@ -1,16 +1,12 @@
-# ICT Legal Rights Chatbot
+# ICT Legal Rights Assistant
 
-A RAG chatbot answering contract, consumer protection, tenancy, and
-employment law questions scoped strictly to Islamabad Capital Territory
-(ICT), Pakistan, grounded only in statute text — no case law, no
-nationwide coverage. Built as a CV portfolio piece demonstrating real
-RAG engineering (hybrid retrieval, reranking, structured citations,
-scope classification), not a toy demo or an enterprise system.
+A RAG-based legal chatbot for Islamabad Capital Territory (ICT), Pakistan law — contract basics, consumer protection, tenancy/rental rights, and employment basics, grounded strictly in statute text with no case law and no nationwide coverage.
 
-Full architecture, reasoning, and evaluation methodology: see the
-project handoff document (kept outside this repo).
+Built end-to-end without LangChain or any RAG framework: custom hybrid retrieval (BM25 + dense fusion via RRF), cross-encoder reranking, structured-output citation extraction, LLM-based scope classification, and a 56-question labeled evaluation set with measured, documented findings — not "tuned until it felt right." Every claim in this repo is backed by real, reproducible evidence; `data/SOURCES.md` is the full engineering log, including the mistakes found and fixed along the way.
 
-## Current status: Phase 2, Step 9 done — full pipeline wired end-to-end
+Full architecture and design reasoning: see the project handoff document (kept outside this repo).
+
+## Status: fully built and evaluated (Steps 1–12 complete, Step 13 partial — see below)
 
 - [x] Phase 1: data collection — all 7 source Acts verified and
       downloaded. See `data/SOURCES.md` for the full verification
@@ -24,52 +20,47 @@ project handoff document (kept outside this repo).
 - [x] Step 4: BM25 index
 - [x] Step 5: hybrid retrieval + RRF (`backend/app/services/retrieval.py`)
 - [x] Step 6: reranking (`backend/app/services/reranker.py`) — cross-encoder
-      ms-marco-MiniLM-L-6-v2, sigmoid-scaled scores. `RERANK_SCORE_THRESHOLD`
-      is still an untuned placeholder (0.0) pending Step 12's eval set —
-      the decline-on-low-score mechanism is wired in Step 9 but currently
-      a no-op until that threshold is real.
+      ms-marco-MiniLM-L-6-v2, sigmoid-scaled scores.
 - [x] Step 7: decomposition + scope check (`backend/app/services/decompose.py`) —
       single Groq call, `openai/gpt-oss-120b`. `overall_scope` (including
       the `mixed` case) is computed deterministically in Python from
       per-sub-question labels, not self-reported by the model.
 - [x] Step 8: generation + structured citations (`backend/app/services/generation.py`) —
       single Groq call per sub-question (answer + cited chunk_ids
-      together, per the handoff's 2-call cost design). Citations are
-      always rendered from stored chunk metadata, never model-written text.
+      together). Citations are always rendered from stored chunk
+      metadata, never model-written text. System prompt hardened
+      against confident-but-ungrounded answers and prompt injection,
+      based on real failures found during evaluation (see Step 12).
 - [x] Step 9: `/api/chat` fully wired (`backend/app/api/routes.py`) —
       per-sub-question routing (scope check → threshold check →
-      generate), citation dedup across sub-questions, multi-part
-      answers labeled by sub-question text for readability, and
-      failure handling: a decompose-layer failure returns HTTP 502;
-      a generation-layer failure for one sub-question degrades to a
-      fallback note for that part only, without failing the rest of
-      the response. All four scenarios (happy path, mixed scope,
-      hard failure, partial failure) tested with real output.
-- [ ] Step 10: frontend
-- [ ] Step 11: remaining edge-case/error states — note: request-level
-      failure handling (Groq call failures) is done as part of Step 9
-      above; what's left here is input-side edge cases (empty/garbage
-      messages, rate limiting, etc.), not yet addressed.
-- [ ] Step 12: evaluation set (30–50 labeled questions) + threshold tuning —
-      this is also what determines the real `RERANK_SCORE_THRESHOLD`
-      value referenced under Step 6 above.
-- [ ] Step 13: deployment — backend containerized and verified locally
-      via Docker (see SOURCES.md for full evidence: models baked into
-      the image at build time, zero runtime network dependency
-      confirmed via `docker run --network none`, Chroma index baked
-      in, CPU-only torch). Live hosting NOT deployed: as of mid-2026,
-      major free-tier platforms (Hugging Face Spaces, Fly.io) removed
-      or restricted free compute for Docker/persistent-API workloads
-      during this project's build (confirmed directly, not assumed —
-      see SOURCES.md). Remaining free options (e.g. Render) offer
-      512MB RAM, insufficient for this stack's embedding model +
-      reranker + vector index. Rather than compromise the architecture
-      to fit a shrinking free-tier landscape, or pay for hosting
-      (breaking this project's explicit free-tier constraint), the
-      backend is fully built, containerized, and evidenced as
-      deployment-ready -- live hosting is deferred pending a viable
-      free platform, not left silently unfinished.
-
+      generate), citation dedup, multi-part answers labeled by
+      sub-question, and graceful failure handling at both the
+      decompose and generation layers.
+- [x] Step 10: frontend (`frontend/`) — React + Vite + Tailwind. Shows
+      the RAG mechanics directly: citation chips, scope badges, and
+      per-sub-question answer/decline breakdown for compound questions.
+- [x] Step 11: edge cases — whitespace/empty input, non-English
+      detection, sub-question count capping, prompt injection
+      resistance (tested against both the scope-classification and
+      generation layers), rate-limit-specific error messaging.
+- [x] Step 12: 56-question labeled evaluation set across retrieval,
+      scope classification, and end-to-end answer correctness. Found
+      and fixed two real honesty failures in generation (confidently
+      answering from tangentially-related text instead of declining);
+      found and documented three retrieval limitations that proved
+      unfixable with available parameters; found that a single
+      rerank-score threshold cannot reliably separate correct-but-
+      uncertain from wrong-but-plausible answers. Full results and
+      reasoning in `data/SOURCES.md`.
+- [x] Step 13 (partial): backend fully containerized via Docker —
+      both ML models and the Chroma index baked into the image at
+      build time, verified to need zero network access at runtime
+      (`docker run --network none`). **Live hosting not deployed**:
+      Hugging Face Spaces and Fly.io both removed/restricted free
+      compute for Docker workloads during this project's build;
+      remaining free options lack sufficient RAM for this stack.
+      Documented in full in `data/SOURCES.md` rather than left silent
+      — this is an external platform constraint, not incomplete work.
 ## Local setup
 
 ```bash
