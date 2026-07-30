@@ -1,15 +1,3 @@
----
-title: ICT Legal Rights Assistant
-emoji: ⚖️
-colorFrom: blue
-colorTo: gray
-sdk: docker
-app_port: 7860
-pinned: false
----
-
-
-
 # ICT Legal Rights Chatbot
 
 A RAG chatbot answering contract, consumer protection, tenancy, and
