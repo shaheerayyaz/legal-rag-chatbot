@@ -4,6 +4,8 @@ A RAG-based legal chatbot for Islamabad Capital Territory (ICT), Pakistan law �
 
 Built end-to-end without LangChain or any RAG framework: custom hybrid retrieval (BM25 + dense fusion via RRF), cross-encoder reranking, structured-output citation extraction, LLM-based scope classification, and a 56-question labeled evaluation set with measured, documented findings — not "tuned until it felt right." Every claim in this repo is backed by real, reproducible evidence; `data/SOURCES.md` is the full engineering log, including the mistakes found and fixed along the way.
 
+**[Watch a working demo](https://www.loom.com/share/ec7347b847e8479784f203827b2d3aba)**
+
 Full architecture and design reasoning: see the project handoff document (kept outside this repo).
 
 ## Status: fully built and evaluated (Steps 1–12 complete, Step 13 partial — see below)
